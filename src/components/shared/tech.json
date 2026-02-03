@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_teches",
+  "info": {
+    "displayName": "tech",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "level": {
+      "type": "enumeration",
+      "enum": [
+        "Beginner",
+        "Intermediate",
+        "Advance"
+      ]
+    }
+  }
+}
